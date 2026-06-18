@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="2" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-18T09:39:48 IST" name="Default suite" finished-at="2026-06-18T09:41:19 IST" duration-ms="91581">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@76ed1b7c]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2026-06-18T09:39:48 IST" name="Default test" finished-at="2026-06-18T09:41:19 IST" duration-ms="91581">
+      <class name="runner.TestRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:runner.TestRunner@76ed1b7c]" started-at="2026-06-18T09:39:48 IST" name="setUpClass" finished-at="2026-06-18T09:39:49 IST" duration-ms="1116" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@68e5c7ae]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@76ed1b7c]" started-at="2026-06-18T09:39:49 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-18T09:40:21 IST" duration-ms="32131" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Search and extract web development courses for beginners in English"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Identify Web Development Courses"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@76ed1b7c]" started-at="2026-06-18T09:40:21 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-18T09:40:47 IST" duration-ms="25803" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate error message for invalid email"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Validate Enterprise Campus Form"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.ElementClickInterceptedException">
+            <message>
+              <![CDATA[element click intercepted: Element <a data-click-key="ent_website._business.click.column_link_for_campus" data-click-value="{&quot;href&quot;:&quot;/campus?utm_campaign=website&amp;utm_content=corp-to-home-footer-for-campus&amp;utm_medium=coursera&amp;utm_source=enterprise&quot;,&quot;namespace&quot;:{&quot;action&quot;:&quot;click&quot;,&quot;app&quot;:&quot;ent_website&quot;,&quot;component&quot;:&quot;column_link_for_campus&quot;,&quot;page&quot;:&quot;_business&quot;},&quot;schema_type&quot;:&quot;FRONTEND&quot;}" data-track="true" data-track-app="ent_website" data-track-page="_business" data-track-action="click" data-track-component="column_link_for_campus" data-track-href="/campus?utm_campaign=website&amp;utm_content=corp-to-home-footer-for-campus&amp;utm_medium=coursera&amp;utm_source=enterprise" href="/campus?utm_campaign=website&amp;utm_content=corp-to-home-footer-for-campus&amp;utm_medium=coursera&amp;utm_source=enterprise" class="rc-GlobalFooter_column_list_item_link">...</a> is not clickable at point (97, 602). Other element would receive the click: <div class="vwo-notification-bar__wrapper">...</div>
+  (Session info: chrome=148.0.7778.97)
+Build info: version: '4.44.0', revision: 'da2039b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [cc7b72f93c1672067fbf0cc30160af65, clickElement {id=f.88E756B7025B88EE37B547706C25D0F3.d.D2957B0BFA666C678748BC7DB382DBA5.e.516}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.97, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\2489120\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57195}, goog:processID: 22720, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57195/devtoo..., se:cdpVersion: 148.0.7778.97, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (cc7b72f93c1672067fbf0cc30160af65)] -> xpath: //*[text()='For Campus']]
+Session ID: cc7b72f93c1672067fbf0cc30160af65]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <a data-click-key="ent_website._business.click.column_link_for_campus" data-click-value="{&quot;href&quot;:&quot;/campus?utm_campaign=website&amp;utm_content=corp-to-home-footer-for-campus&amp;utm_medium=coursera&amp;utm_source=enterprise&quot;,&quot;namespace&quot;:{&quot;action&quot;:&quot;click&quot;,&quot;app&quot;:&quot;ent_website&quot;,&quot;component&quot;:&quot;column_link_for_campus&quot;,&quot;page&quot;:&quot;_business&quot;},&quot;schema_type&quot;:&quot;FRONTEND&quot;}" data-track="true" data-track-app="ent_website" data-track-page="_business" data-track-action="click" data-track-component="column_link_for_campus" data-track-href="/campus?utm_campaign=website&amp;utm_content=corp-to-home-footer-for-campus&amp;utm_medium=coursera&amp;utm_source=enterprise" href="/campus?utm_campaign=website&amp;utm_content=corp-to-home-footer-for-campus&amp;utm_medium=coursera&amp;utm_source=enterprise" class="rc-GlobalFooter_column_list_item_link">...</a> is not clickable at point (97, 602). Other element would receive the click: <div class="vwo-notification-bar__wrapper">...</div>
+  (Session info: chrome=148.0.7778.97)
+Build info: version: '4.44.0', revision: 'da2039b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [cc7b72f93c1672067fbf0cc30160af65, clickElement {id=f.88E756B7025B88EE37B547706C25D0F3.d.D2957B0BFA666C678748BC7DB382DBA5.e.516}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.97, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\2489120\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57195}, goog:processID: 22720, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57195/devtoo..., se:cdpVersion: 148.0.7778.97, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (cc7b72f93c1672067fbf0cc30160af65)] -> xpath: //*[text()='For Campus']]
+Session ID: cc7b72f93c1672067fbf0cc30160af65
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:224)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:225)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+at jdk.proxy2/jdk.proxy2.$Proxy28.click(Unknown Source)
+at pages.EnterprisePage.openEnterpriseAndCampus(EnterprisePage.java:35)
+at stepDefinitions.EnterpriseSteps.open_enterprise(EnterpriseSteps.java:37)
+at ✽.user navigates to For Enterprise and opens Campus(file:///C:/Users/2489120/Downloads/Coursera_Final_project/CourseEra%20final%20(1)/CourseEra/src/test/resources/features/enterprise.feature:14)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.ElementClickInterceptedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@76ed1b7c]" started-at="2026-06-18T09:40:47 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-18T09:41:19 IST" duration-ms="32188" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Extract all languages and levels from Coursera"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Extract Language Learning Details"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:runner.TestRunner@76ed1b7c]" started-at="2026-06-18T09:41:19 IST" name="tearDownClass" finished-at="2026-06-18T09:41:19 IST" duration-ms="300" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- runner.TestRunner -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
